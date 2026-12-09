@@ -414,3 +414,5 @@ Distributed under the **MIT License**. See [`LICENSE`](LICENSE) for complete ter
 
 **Adarsh Kumar Singh**  
 *Built as an independent software project focused on applying computer vision, on-device machine learning, and modern Android design to streamline physical academic evaluations.*
+
+---
